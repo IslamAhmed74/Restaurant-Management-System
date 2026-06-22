@@ -5,6 +5,8 @@ VisualStudioVersion = 17.3.32929.385
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsFormsApp1", "WindowsFormsApp1\WindowsFormsApp1.csproj", "{D1F5CDF9-2EC1-4FDD-96F1-F7DC690FED6B}"
 EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Resturant MS", "Resturant MS\Resturant MS.vdproj", "{0A399012-9C79-4FD9-9682-2BE3AB60D330}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,8 @@ Global
 		{D1F5CDF9-2EC1-4FDD-96F1-F7DC690FED6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D1F5CDF9-2EC1-4FDD-96F1-F7DC690FED6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D1F5CDF9-2EC1-4FDD-96F1-F7DC690FED6B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A399012-9C79-4FD9-9682-2BE3AB60D330}.Debug|Any CPU.ActiveCfg = Debug
+		{0A399012-9C79-4FD9-9682-2BE3AB60D330}.Release|Any CPU.ActiveCfg = Release
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
